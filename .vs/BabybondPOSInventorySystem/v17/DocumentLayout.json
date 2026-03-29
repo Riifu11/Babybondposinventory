@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|c:\\users\\maric\\documents\\visual studio\\babybondposinventorysystem\\babybondposinventorysystem\\pos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\pos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\packages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\packages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\packages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\packages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\pospackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\pospackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\pospackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\pospackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\pos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\pos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\inventorylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\inventorylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\stocks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\stocks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\packagelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\packagelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\stocks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\stocks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\activitylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\activitylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\babybondposinventorysystem\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42018FA5-A8B2-4AB3-9CC2-87DFE42B2D56}|BabybondPOSInventorySystem\\BabybondPOSInventorySystem.csproj|solutionrelative:babybondposinventorysystem\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "POS.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POS.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\POS.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POS.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\POS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T13:49:09.361Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Packages.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Packages.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Packages.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Packages.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Packages.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T08:06:42.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Packages.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Packages.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Packages.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Packages.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Packages.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T08:06:31.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "POSPackage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POSPackage.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\POSPackage.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POSPackage.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\POSPackage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T08:00:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Dashboard.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T07:53:31.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "POSPackage.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POSPackage.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\POSPackage.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POSPackage.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\POSPackage.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwCYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:09:23.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InventoryLog.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\InventoryLog.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\InventoryLog.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\InventoryLog.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\InventoryLog.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAgwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T04:35:11.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Stocks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Stocks.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Stocks.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Stocks.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Stocks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T05:46:58.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ActivityLogger.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\ActivityLogger.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\ActivityLogger.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\ActivityLogger.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\ActivityLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T04:26:43.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\History.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\History.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\History.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\History.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwEIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T04:21:07.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "POS.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POS.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\POS.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\POS.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\POS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T07:08:59.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Home.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Home.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Home.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T07:52:39.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PackageList.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\PackageList.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\PackageList.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\PackageList.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\PackageList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:21:26.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Dashboard.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Dashboard.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T00:36:48.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "History.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\History.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\History.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\History.cs [Design]",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\History.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T05:17:46.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Reports.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Reports.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Reports.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Reports.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwD0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:31:35.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Program.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Program.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Program.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:28:47.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Stocks.cs",
+              "DocumentMoniker": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Stocks.cs",
+              "RelativeDocumentMoniker": "BabybondPOSInventorySystem\\Stocks.cs",
+              "ToolTip": "C:\\Users\\maric\\Documents\\Visual studio\\BabybondPOSInventorySystem\\BabybondPOSInventorySystem\\Stocks.cs",
+              "RelativeToolTip": "BabybondPOSInventorySystem\\Stocks.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T05:47:01.651Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
